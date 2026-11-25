@@ -1,5 +1,3 @@
-#include <bits/stdc++.h>
-using namespace std;
 class solution{
 public:
   int finding_smallest_number(vector<int> & nums){
